@@ -1,17 +1,11 @@
-
 name: Gradle Test Validation
 
-on:
-  push:
-    branches: [ master ]
-  pull_request:
-    branches: [ master ]
-  workflow_dispatch:
+on: push
 
 jobs:
   validate:
     name: Validate with Gradle Tests
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - name: Checkout repository
